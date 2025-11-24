@@ -25,3 +25,9 @@ touch CodeAlly.svg
 ls --color=auto
 mv CodeAlly.svg client/assets/icons
 find
+mv CodeRoad client/assets/icons
+touch CodeRoad
+ls --color=auto
+mv CodeRoad client/assets/icons
+mv CodeRoad.svg clint/assets/icons
+mv CodeRoad.svg client/assets/icons
