@@ -34,3 +34,4 @@ mv CodeRoad.svg client/assets/icons
 rm CodeRoad
 mv freeCodeCamp.svg client/assets/icons
 find
+mkdir client/assets/fonts
