@@ -33,3 +33,4 @@ mv CodeRoad.svg clint/assets/icons
 mv CodeRoad.svg client/assets/icons
 rm CodeRoad
 mv freeCodeCamp.svg client/assets/icons
+find
