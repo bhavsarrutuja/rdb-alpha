@@ -4,3 +4,4 @@ cd..
 cd ..
 cd ..
 ls --color=auto
+find -name images
